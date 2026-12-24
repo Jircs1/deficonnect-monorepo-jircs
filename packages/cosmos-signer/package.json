@@ -46,7 +46,7 @@
     "@cosmjs/amino": "^0.28.4",
     "@cosmjs/encoding": "^0.28.4",
     "@cosmjs/proto-signing": "^0.28.4",
-    "@cosmjs/stargate": "^0.28.4",
+    "@cosmjs/stargate": "^0.39.0",
     "@deficonnect/types": "^2.0.3",
     "cosmjs-types": "^0.5.0"
   }
